@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elijah Millan (Eli) — Christening &amp; 1st Birthday Invitation</title>
+  <meta name="description" content="Join us to witness the Christening and celebrate the 1st Birthday of Elijah Millan (Eli) on December 27, 2026 at Santuario De Santa Barbara Holy Family Parish, followed by reception at McDonald’s." />
+
+  <!-- Open Graph / Messenger & Facebook Link Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Elijah Millan (Eli) — Christening &amp; 1st Birthday" />
+  <meta property="og:title" content="Elijah Millan (Eli) — Christening &amp; 1st Birthday Invitation" />
+  <meta property="og:description" content="Sunday, December 27, 2026 • 10:00 AM Church • Reception at McDonald’s. Tap to view invitation and RSVP." />
+  <meta property="og:image" content="assets/photos/og1.png?v=3" />
+  <meta property="og:image:secure_url" content="assets/photos/og1.png?v=3" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Elijah Millan Christening &amp; 1st Birthday Invitation Preview" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Elijah Millan (Eli) — Christening &amp; 1st Birthday Invitation" />
+  <meta name="twitter:description" content="Sunday, December 27, 2026 • 10:00 AM Church • Reception at McDonald’s." />
+  <meta name="twitter:image" content="assets/photos/og1.png?v=3" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="locked">
+
+  <!-- Sky Blue & White Background + Animated Blue Bears & White Clouds -->
+  <div class="ambient-bg" aria-hidden="true">
+    <img
+      class="bg-photo"
+      data-candidates="assets/photos/background.jpg,assets/photos/background.png,assets/photos/Background.jpg,assets/photos/Background.png,photos/background.jpg"
+      src="assets/photos/background.jpg"
+      alt=""
+      onerror="this.style.display='none'"
+    />
+    <div class="bg-photo-tint"></div>
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+    <div id="sky-container" class="sky-container"></div>
+  </div>
+
+  <!-- Envelope Front Page (First Screen) -->
+  <div id="envelope-gate" class="envelope-gate" role="dialog" aria-modal="true" aria-label="Christening and 1st birthday invitation envelope">
+    <div class="gate-editorial-stage">
+      <header class="gate-header">
+        <p class="gate-script">Dearest</p>
+        <p class="gate-recipient">NINONG, NINANG &amp; BELOVED GUESTS</p>
+        <h2 class="gate-headline">BLESSED &amp; ONE</h2>
+
+        <div class="gate-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-diamonds">
+            <i></i><i></i><i></i><i></i>
+          </span>
+          <span class="divider-line"></span>
+        </div>
+
+        <p class="gate-event-kicker">ELIJAH MILLAN (ELI) • CHRISTENING &amp; 1ST BIRTHDAY</p>
+        <p class="gate-event-date">12.27.2026 • 10:00 AM</p>
+      </header>
+
+      <!-- Sky Blue Envelope with Gold Wax Seal -->
+      <div class="envelope-scene">
+        <div class="velvet-envelope" id="velvet-envelope">
+          <div class="envelope-letter-peek" aria-hidden="true">
+            <span>Christening &amp; 1st Birthday</span>
+            <strong>Elijah “Eli”</strong>
+          </div>
+
+          <div class="envelope-back"></div>
+          <div class="envelope-flap-top"></div>
+          <div class="envelope-pocket"></div>
+
+          <button
+            id="open-invitation-btn"
+            class="wax-seal-btn"
+            type="button"
+            aria-label="Tap the gold wax seal to open Elijah's invitation"
+          >
+            <span class="wax-seal-outer" aria-hidden="true">
+              <span class="wax-seal-inner">
+                <span class="wax-monogram">EM</span>
+              </span>
+            </span>
+            <span class="wax-tap-hint">Tap Seal to Open</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Elegant Name Gate (Shown after tapping seal) -->
+  <div id="name-gate" class="name-gate hidden" role="dialog" aria-modal="true" aria-labelledby="name-gate-title">
+    <div class="name-gate-card">
+      <span class="section-label">A Warm Welcome</span>
+      <h2 id="name-gate-title">Please Type Your <em>Full Name</em></h2>
+      <p class="name-gate-subtitle">
+        Kindly enter your name below so we may unveil Elijah’s invitation tailored especially for you.
+      </p>
+
+      <form id="name-gate-form" class="name-gate-form">
+        <label for="guest-lookup-input" class="sr-only">Your Full Name</label>
+        <input
+          id="guest-lookup-input"
+          type="text"
+          autocomplete="name"
+          required
+          placeholder="e.g., Maria Santos or Juan Dela Cruz"
+        />
+
+        <button type="submit" class="btn-primary name-gate-btn">
+          View Invitation
+        </button>
+      </form>
+      <p id="name-gate-error" class="name-gate-error" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <!-- Floating Audio Bar -->
+  <aside id="audio-bar" class="audio-bar hidden" aria-label="Background music controls">
+    <button id="music-toggle-btn" class="audio-btn" type="button">
+      <span id="music-status-text">Play Music</span>
+    </button>
+    <span class="track-pill">Background Music</span>
+  </aside>
+
+  <main id="main-content" class="main-content">
+
+    <!-- STEP 1: GODPARENT PROPOSAL -->
+    <section id="godparent-invite" class="section godparent-gate-section hidden">
+      <div class="container narrow-container">
+        <div class="invite-card-panel proposal-card-panel text-reveal">
+          <span class="section-label">A Special Proposal</span>
+          <h2 id="proposal-title">Will You Be My <em>Ninong?</em></h2>
+
+          <!-- 4-Photo Slideshow Above Proposal Letter with Ken Burns & Crossfade -->
+          <div class="slideshow proposal-slideshow elegant-slideshow" id="proposal-slideshow" aria-label="Baby Elijah proposal photos">
+            <div class="slides-track">
+              <div class="slide active">
+                <img
+  data-candidates="assets/photos/proposal/proposal1.jpg,assets/photos/proposal/proposal2.jpg,assets/photos/proposal/proposal3.jpg,assets/photos/proposal/proposal4.jpg"
+  src="assets/photos/proposal/proposal1.jpg"
+  alt="Baby Elijah Millan photo 1"
+/>
+              </div>
+              <div class="slide">
+                <img
+                  data-candidates="assets/photos/proposal/proposal2.jpg,assets/photos/proposal/proposal2.png,assets/photos/eli/eli2.jpg,assets/photos/eli/eli2.png,assets/photos/gallery/gallery-2.jpg,assets/photos/og1.png"
+                  src="assets/photos/proposal/proposal2.jpg"
+                  alt="Baby Elijah Millan photo 2"
+                />
+              </div>
+              <div class="slide">
+                <img
+                  data-candidates="assets/photos/proposal/proposal3.jpg,assets/photos/proposal/proposal3.png,assets/photos/eli/eli3.jpg,assets/photos/eli/eli3.png,assets/photos/gallery/gallery-3.jpg,assets/photos/og1.png"
+                  src="assets/photos/proposal/proposal3.jpg"
+                  alt="Baby Elijah Millan photo 3"
+                />
+              </div>
+              <div class="slide">
+                <img
+                  data-candidates="assets/photos/proposal/proposal4.jpg,assets/photos/proposal/proposal4.png,assets/photos/eli/eli4.jpg,assets/photos/eli/eli4.png,assets/photos/gallery/gallery-4.jpg,assets/photos/og1.png"
+                  src="assets/photos/proposal/proposal4.jpg"
+                  alt="Baby Elijah Millan photo 4"
+                />
+              </div>
+            </div>
+            <button type="button" class="slide-btn prev-btn" id="proposal-prev" aria-label="Previous photo">‹</button>
+            <button type="button" class="slide-btn next-btn" id="proposal-next" aria-label="Next photo">›</button>
+            <div class="slide-dots" id="proposal-dots" aria-label="Proposal slideshow indicators"></div>
+          </div>
+
+          <div class="lead-message proposal-copy letter-body">
+            <p id="proposal-greeting" class="proposal-greeting">Dear Tito,</p>
+            <p>
+              I am still little and I need an extra pair of hands to guide me, help me grow, and teach me God’s ways. I think yours would be the best because my parents told me so.
+            </p>
+            <p>
+              Daddy and Mommy have said that you’ve been an important part of their lives, so I would like you to be part of mine too.
+            </p>
+            <p class="proposal-signoff">
+              Love, Elijah Millan (Eli).<br />
+              <strong id="proposal-ask-line">Will You Be My Ninong?</strong>
+            </p>
+          </div>
+
+          <div class="decision-actions">
+            <button type="button" id="accept-godparent-btn" class="btn-primary decision-btn">
+              Yes, I Accept with Joy
+            </button>
+            <button type="button" id="decline-godparent-btn" class="btn-ghost decision-btn">
+              Regretfully Decline
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRANCH A: SHOWN WHEN GODPARENT ACCEPTS OR USER IS A REGULAR GUEST -->
+    <div id="accepted-details-wrapper" class="hidden">
+
+      <!-- 1. CELEBRANT HEADER -->
+      <section id="celebrant" class="section section-alt">
+        <div class="container narrow-container text-center">
+          <h1 class="celebrant-name">
+            Elijah <em>Millan</em>
+          </h1>
+          <p class="nickname-tag">
+            Affectionately called <strong>“ELI”</strong>
+          </p>
+
+          <figure class="celebrant-featured-photo">
+            <img
+              data-candidates="assets/photos/eli/eli-hero.jpg,assets/photos/eli/eli-hero.png,assets/photos/proposal/proposal%201.jpg,assets/photos/gallery/gallery-1.jpg,assets/photos/og1.png"
+              src="assets/photos/eli/eli-hero.jpg"
+              alt="Elijah Millan (Eli)"
+            />
+          </figure>
+
+          <p class="kicker">Christening &amp; 1st Birthday</p>
+          <p class="hero-date">
+            Sunday, December 27, 2026 • 10:00 AM Church • Reception at McDonald’s
+          </p>
+          <div class="hero-actions center-actions">
+            <a href="#venue" class="btn-primary">Celebration Details</a>
+            <a href="#rsvp" class="btn-ghost">Proceed to RSVP</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. ACCEPTANCE MESSAGE -->
+      <section id="acceptance-message-section" class="section hidden">
+        <div class="container narrow-container">
+          <div class="invite-card-panel acceptance-banner">
+            <span class="section-label">With Joyful Hearts</span>
+            <h2>Thank You for Saying <em>Yes!</em></h2>
+            <p id="acceptance-personalized-text" class="lead-message">
+              Our hearts are overflowing with joy knowing you have accepted to be a guiding light in
+              <strong>Elijah “Eli” Millan’s</strong> life. We cannot wait to celebrate his Christening and 1st Birthday with you on <strong>December 27, 2026</strong>!
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. COUNTDOWN SECTION -->
+      <section id="countdown" class="section">
+        <div class="container narrow-container countdown-center">
+          <span class="section-label">Counting Down</span>
+          <h2>Until <em>Eli’s Special Day</em></h2>
+          <p class="section-desc center-desc">
+            December 27, 2026 • Church at 10:00 AM • Reception after church at McDonald’s
+          </p>
+
+          <div class="countdown-grid" id="countdown-timer" aria-live="polite">
+            <div class="time-box">
+              <span id="cd-days">00</span>
+              <small>Days</small>
+            </div>
+            <div class="time-box">
+              <span id="cd-hours">00</span>
+              <small>Hours</small>
+            </div>
+            <div class="time-box">
+              <span id="cd-minutes">00</span>
+              <small>Minutes</small>
+            </div>
+            <div class="time-box">
+              <span id="cd-seconds">00</span>
+              <small>Seconds</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. CEREMONY & RECEPTION VENUES -->
+      <section id="venue" class="section section-alt">
+        <div class="container">
+          <span class="section-label">Venues</span>
+          <h2>Ceremony &amp; <em>Reception</em></h2>
+          <p class="section-desc">
+            Join us for the Christening ceremony at <strong>10:00 AM</strong> at Santuario De Santa Barbara Holy Family Parish, followed right after by our celebration at <strong>McDonald’s</strong>.
+          </p>
+
+          <div class="venue-cards-grid">
+            <!-- Church Card -->
+            <article class="venue-card">
+              <div class="venue-badge">Ceremony • 10:00 AM</div>
+              <h3>Santuario De Santa Barbara Holy Family Parish</h3>
+              <p class="venue-address">Poblacion Sur, Don Marcelino Bautista Street (Provincial Road), Santa Barbara, 2419 Pangasinan • Dec 27, 2026 at 10:00 AM</p>
+
+              <div class="slideshow venue-card-slideshow" id="church-slideshow" aria-label="Santuario De Santa Barbara Holy Family Parish photos">
+                <div class="slides-track">
+                  <div class="slide active">
+                    <img
+                      data-candidates="assets/photos/church/church1.png,assets/photos/church/Church1.png,assets/photos/church/church1.jpg,assets/photos/church/Church1.jpg,photos/church/church1.png,photos/church/church1.jpg"
+                      src="assets/photos/church/church1.png"
+                      alt="Santuario De Santa Barbara Holy Family Parish 1"
+                    />
+                  </div>
+                  <div class="slide">
+                    <img
+                      data-candidates="assets/photos/church/church2.jpg,assets/photos/church/church2.jpeg,assets/photos/church/Church2.jpg,assets/photos/church/church2.png"
+                      src="assets/photos/church/church2.jpg"
+                      alt="Santuario De Santa Barbara Holy Family Parish 2"
+                    />
+                  </div>
+                  <div class="slide">
+                    <img
+                      data-candidates="assets/photos/church/church3.jpg,assets/photos/church/church3.jpeg,assets/photos/church/Church3.jpg,assets/photos/church/church3.png"
+                      src="assets/photos/church/church3.jpg"
+                      alt="Santuario De Santa Barbara Holy Family Parish 3"
+                    />
+                  </div>
+                </div>
+                <button type="button" class="slide-btn prev-btn" id="church-prev" aria-label="Previous church photo">‹</button>
+                <button type="button" class="slide-btn next-btn" id="church-next" aria-label="Next church photo">›</button>
+                <div class="slide-dots" id="church-dots" aria-label="Church slideshow indicators"></div>
+              </div>
+
+              <div class="venue-map-box">
+                <div id="church-qr" class="venue-qr-box" aria-label="QR Code for Santuario De Santa Barbara Holy Family Parish location"></div>
+                <div class="venue-map-actions">
+                  <span class="qr-caption">Scan QR or tap below for directions</span>
+                  <a
+                    id="church-maps-link"
+                    href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJsSjfuU9CkTMR2qMuD5Dy8_k"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-primary venue-map-btn"
+                  >
+                    View Maps
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Reception Card -->
+            <article class="venue-card venue-card-reception">
+              <div>
+                <div class="venue-badge venue-badge-sky">Reception • After Church</div>
+                <h3>McDonald’s</h3>
+                <p class="venue-address">500 Calasiao - Urdaneta Rd, Santa Barbara, Pangasinan • After Church Ceremony</p>
+
+                <div class="slideshow venue-card-slideshow" id="reception-slideshow" aria-label="McDonald’s reception photos">
+                  <div class="slides-track">
+                    <div class="slide active">
+                      <img
+                        data-candidates="assets/photos/reception/mcdo1.jpg,assets/photos/reception/mcdo1.jpg,assets/photos/reception/mcdo1.jpg,assets/photos/reception/mcdo1.jpg,assets/photos/reception/mcdo1.jpg,assets/photos/reception/mcdo1.jpg"
+                        src="assets/photos/reception/mcdo1.jpg"
+                        alt="McDonald’s Reception 1"
+                      />
+                    </div>
+                    <div class="slide">
+                      <img
+                        data-candidates="assets/photos/reception/mcdotwo.png,assets/photos/reception/mcdotwo.png,assets/photos/reception/mcdotwo.png,assets/photos/reception/mcdotwo.png,assets/photos/reception/mcdotwo.png,assets/photos/reception/mcdotwo.png"
+                        src="assets/photos/reception/mcdotwo.png"
+                        alt="McDonald’s Reception 2"
+                      />
+                    </div>
+                    <div class="slide">
+                      <img
+                        data-candidates="assets/photos/reception/mcdo3.png,assets/photos/reception/mcdo3.png,assets/photos/reception/mcdo3.png,assets/photos/reception/mcdo3.png,assets/photos/reception/mcdo3.png,assets/photos/reception/mcdo3.png"
+                        src="assets/photos/reception/mcdo3.png"
+                        alt="McDonald’s Reception 3"
+                      />
+                    </div>
+                  </div>
+                  <button type="button" class="slide-btn prev-btn" id="reception-prev" aria-label="Previous reception photo">‹</button>
+                  <button type="button" class="slide-btn next-btn" id="reception-next" aria-label="Next reception photo">›</button>
+                  <div class="slide-dots" id="reception-dots" aria-label="Reception slideshow indicators"></div>
+                </div>
+
+                <div class="venue-map-box">
+                  <div id="reception-qr" class="venue-qr-box" aria-label="QR Code for McDonald’s reception location"></div>
+                  <div class="venue-map-actions">
+                    <span class="qr-caption">Scan QR or tap below for directions</span>
+                    <a
+                      id="reception-maps-link"
+                      href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ-zm0HABDkTMRLEiAwMPaG4E"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn-primary venue-map-btn"
+                    >
+                      View Maps
+                    </a>
+                  </div>
+                </div>
+
+                <p class="venue-note">
+                  Following the Christening ceremony at Santuario De Santa Barbara Holy Family Parish at 10:00 AM,
+                  please join us at McDonald’s in Santa Barbara, Pangasinan for food, fellowship, and celebration with baby Eli!
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. PHOTO GALLERY -->
+      <section id="gallery" class="section">
+        <div class="container">
+          <span class="section-label">Moments with Eli</span>
+          <h2>Photo <em>Gallery</em></h2>
+          <p class="section-desc">
+            Sweet snapshots of little <strong>Elijah “Eli”</strong> leading up to his Christening and 1st Birthday celebration.
+          </p>
+
+          <div class="gallery-grid-12" id="gallery-grid">
+            <figure class="gallery-item">
+              <img data-candidates="assets/photos/gallery/gallery-1.jpg,assets/photos/gallery/gallery-1.png,assets/photos/gallery/1.jpg" src="assets/photos/gallery/gallery-1.jpg" alt="Elijah Eli memory 1" />
+            </figure>
+            <figure class="gallery-item">
+              <img data-candidates="assets/photos/gallery/gallery-2.jpg,assets/photos/gallery/gallery-2.png,assets/photos/gallery/2.jpg" src="assets/photos/gallery/gallery-2.jpg" alt="Elijah Eli memory 2" />
+            </figure>
+            <figure class="gallery-item">
+              <img data-candidates="assets/photos/gallery/gallery-3.jpg,assets/photos/gallery/gallery-3.png,assets/photos/gallery/3.jpg" src="assets/photos/gallery/gallery-3.jpg" alt="Elijah Eli memory 3" />
+            </figure>
+            <figure class="gallery-item">
+              <img data-candidates="assets/photos/gallery/gallery-4.jpg,assets/photos/gallery/gallery-4.png,assets/photos/gallery/4.jpg" src="assets/photos/gallery/gallery-4.jpg" alt="Elijah Eli memory 4" />
+            </figure>
+            <figure class="gallery-item">
+              <img data-candidates="assets/photos/gallery/gallery-5.jpg,assets/photos/gallery/gallery-5.png,assets/photos/gallery/5.jpg" src="assets/photos/gallery/gallery-5.jpg" alt="Elijah Eli memory 5" />
+            </figure>
+            <figure class="gallery-item">
+              <img data-candidates="assets/photos/gallery/gallery-6.jpg,assets/photos/gallery/gallery-6.png,assets/photos/gallery/6.jpg" src="assets/photos/gallery/gallery-6.jpg" alt="Elijah Eli memory 6" />
+            </figure>
+            <figure class="gallery-item">
+              <img data-candidates="assets/photos/gallery/gallery-7.jpg,assets/photos/gallery/gallery-7.png,assets/photos/gallery/7.jpg" src="assets/photos/gallery/gallery-7.jpg" alt="Elijah Eli memory 7" />
+            </figure>
+            <figure class="gallery-item">
+              <img data-candidates="assets/photos/gallery/gallery-8.jpg,assets/photos/gallery/gallery-8.png,assets/photos/gallery/8.jpg" src="assets/photos/gallery/gallery-8.jpg" alt="Elijah Eli memory 8" />
+            </figure>
+            <figure class="gallery-item">
+              <img data-candidates="assets/photos/gallery/gallery-9.jpg,assets/photos/gallery/gallery-9.png,assets/photos/gallery/9.jpg" src="assets/photos/gallery/gallery-9.jpg" alt="Elijah Eli memory 9" />
+            </figure>
+            <figure class="gallery-item">
+              <img data-candidates="assets/photos/gallery/gallery-10.jpg,assets/photos/gallery/gallery-10.png,assets/photos/gallery/10.jpg" src="assets/photos/gallery/gallery-10.jpg" alt="Elijah Eli memory 10" />
+            </figure>
+            <figure class="gallery-item">
+              <img data-candidates="assets/photos/gallery/gallery-11.jpg,assets/photos/gallery/gallery-11.png,assets/photos/gallery/11.jpg" src="assets/photos/gallery/gallery-11.jpg" alt="Elijah Eli memory 11" />
+            </figure>
+            <figure class="gallery-item">
+              <img data-candidates="assets/photos/gallery/gallery-12.jpg,assets/photos/gallery/gallery-12.png,assets/photos/gallery/12.jpg" src="assets/photos/gallery/gallery-12.jpg" alt="Elijah Eli memory 12" />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. DRESS CODE -->
+      <section id="dresscode" class="section section-alt">
+        <div class="container narrow-container">
+          <div class="gift-panel dresscode-panel">
+            <span class="section-label">Dress Code</span>
+            <h2>White / <em>Touch of Blue</em></h2>
+
+            <div class="clothes-stage" aria-hidden="true">
+              <div class="clothes-sway">
+                <svg viewBox="0 0 140 120" width="126" height="108" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M70 12C70 7.5 74.5 5 78 8C81 10.5 79.5 15 74 17L70 19" stroke="#B58214" stroke-width="3.2" stroke-linecap="round"/>
+                  <path d="M70 19L30 40H110L70 19Z" stroke="#D4A834" stroke-width="3" stroke-linejoin="round" fill="#FFFFFF"/>
+                  <path d="M44 40L32 56L44 63L48 53V98C48 101.3 50.7 104 54 104H86C89.3 104 92 101.3 92 98V53L96 63L108 56L96 40H82C80 46 75.5 49 70 49C64.5 49 60 46 58 40H44Z" fill="url(#boyShirtGrad)" stroke="#2D6DA3" stroke-width="2.4" stroke-linejoin="round"/>
+                  <path d="M62 49L70 55L78 49L76 58L70 55L64 58L62 49Z" fill="#3B82C4"/>
+                  <circle cx="70" cy="67" r="2.2" fill="#2D6DA3"/>
+                  <circle cx="70" cy="77" r="2.2" fill="#2D6DA3"/>
+                  <circle cx="70" cy="87" r="2.2" fill="#2D6DA3"/>
+                  <defs>
+                    <linearGradient id="boyShirtGrad" x1="32" y1="40" x2="108" y2="104" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#FFFFFF"/>
+                      <stop offset="100%" stop-color="#D7EEFF"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+            </div>
+
+            <p class="gift-message">
+              We kindly invite our guests and godparents to come in <strong>White / Touch of Blue</strong>. 🤍💙
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. GIFT IDEAS -->
+      <section id="gifts" class="section">
+        <div class="container narrow-container">
+          <div class="gift-panel">
+            <span class="section-label">Gift Ideas</span>
+            <h2>Little Wishes <em>for Eli</em></h2>
+
+            <div class="gift-box-stage" aria-hidden="true">
+              <div class="gift-box">
+                <div class="gift-lid">
+                  <span class="gift-bow-left"></span>
+                  <span class="gift-bow-right"></span>
+                  <span class="gift-bow-knot"></span>
+                </div>
+                <div class="gift-body">
+                  <span class="gift-ribbon-v"></span>
+                  <span class="gift-ribbon-h"></span>
+                </div>
+              </div>
+            </div>
+
+            <p class="gift-message">
+              Your prayers and presence are the greatest gifts of all. Should you wish to bless Eli with a token of love, here are a few helpful ideas:
+            </p>
+
+            <ul class="gift-ideas-list">
+              <li>Monetary Gift</li>
+              <li>Montessori Toys</li>
+              <li>EQ Water Wipes</li>
+              <li>Lactum 1–3</li>
+              <li>Clothes (1 Year Old and Up)</li>
+              <li>Diaper 3XL — EQ / Beybiko Pants</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. BAPTISMAL SPONSORS -->
+      <section id="godparents" class="section section-alt">
+        <div class="container">
+          <span class="section-label">Baptismal Sponsors</span>
+          <h2>Ninong &amp; <em>Ninang</em></h2>
+          <p class="section-desc">
+            Guiding and praying for <strong>Elijah “Eli” Millan</strong> as he grows in faith, kindness, and joy.
+          </p>
+
+          <div class="godparents-grid">
+            <article class="godparent-card">
+              <h3>Ninong</h3>
+              <ul class="sponsor-list" id="ninong-display-list"></ul>
+            </article>
+
+            <article class="godparent-card">
+              <h3>Ninang</h3>
+              <ul class="sponsor-list" id="ninang-display-list"></ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- BRANCH B: SHOWN WHEN GODPARENT DECLINES -->
+    <div id="declined-message-wrapper" class="hidden">
+      <section id="declined-grace" class="section section-alt">
+        <div class="container narrow-container">
+          <div class="invite-card-panel declined-panel">
+            <span class="section-label">With Sincere Gratitude</span>
+            <h2>You Are Always in <em>Our Hearts</em></h2>
+            <p class="lead-message">
+              We completely understand and truly appreciate your honesty and warmth. Your name has been removed from the godparent invitation list for
+              <strong>Elijah “Eli”</strong>, and we wish you every blessing.
+            </p>
+            <p class="lead-message" style="margin-top: 14px;">
+              Kindly complete the brief RSVP form below so we can properly record your response. May God continue to bless you abundantly!
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- 9. KINDLY RESPOND (RSVP & ATTENDANCE) -->
+    <section id="rsvp" class="section section-alt hidden">
+      <div class="container narrow-container">
+        <div id="rsvp-card-box" class="rsvp-card-box">
+          <div class="rsvp-header">
+            <span class="section-label rsvp-eyebrow">Kindly Respond</span>
+            <h2 class="rsvp-heading">RSVP &amp; <em>Attendance</em></h2>
+            <p id="rsvp-role-badge" class="rsvp-role-badge hidden"></p>
+          </div>
+
+          <form id="rsvp-form" class="rsvp-form">
+            <!-- Step 1: Guest Information -->
+            <div class="rsvp-step-block">
+              <div class="rsvp-step-title">
+                <span class="rsvp-step-num">1</span>
+                <span>Your Information</span>
+              </div>
+
+              <div class="field">
+                <label for="fullName">Full Name <span class="req-star">*</span></label>
+                <input id="fullName" name="fullName" type="text" required placeholder="Enter your full name" />
+              </div>
+            </div>
+
+            <!-- Step 2: Response Selection -->
+            <div class="rsvp-step-block">
+              <div class="rsvp-step-title">
+                <span class="rsvp-step-num">2</span>
+                <span>Response &amp; Attendance <span class="req-star">*</span></span>
+              </div>
+
+              <div class="field">
+                <div class="radio-group" id="rsvp-radio-group">
+                  <label class="radio-option">
+                    <input type="radio" name="attendance" value="Accepts as Ninong/Ninang & will attend." required />
+                    <span>Yes, I accept as Ninong/Ninang and will attend.</span>
+                  </label>
+
+                  <label class="radio-option">
+                    <input type="radio" name="attendance" value="Accepts as Ninong/Ninang & will attend with kid/s." />
+                    <span>Yes, I accept and will attend with my kid/s.</span>
+                  </label>
+
+                  <label class="radio-option">
+                    <input type="radio" name="attendance" value="Declines with regret." />
+                    <span>Declines with regret.</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 3: Companion & Kid(s) Details -->
+            <div id="additional-guests-block" class="rsvp-step-block">
+              <div class="rsvp-step-title">
+                <span class="rsvp-step-num">3</span>
+                <span>Additional Guests (Optional)</span>
+              </div>
+
+              <!-- Dynamic Kid/s Name(s) Section -->
+              <div id="kids-section" class="field hidden">
+                <label>Kid/s Name(s)</label>
+                <div id="kids-inputs-list" class="kids-inputs-list">
+                  <div class="kid-row">
+                    <input type="text" name="kidName[]" placeholder="Kid 1 Full Name" />
+                  </div>
+                </div>
+                <button type="button" id="add-kid-btn" class="add-kid-btn">+ Add Another Kid</button>
+              </div>
+
+              <!-- Companion Name -->
+              <div id="companion-section" class="field">
+                <label for="companionName">Adult Companion Name</label>
+                <input id="companionName" name="companionName" type="text" placeholder="Enter companion's full name (if bringing one)" />
+              </div>
+            </div>
+
+            <!-- Guest & RSVP Note -->
+            <div class="rsvp-policy-note">
+              <span aria-hidden="true">🧸</span>
+              <p>
+                Thank you for confirming your response for <strong>Elijah Millan’s (Eli)</strong> Christening &amp; 1st Birthday on <strong>December 27, 2026</strong>.
+              </p>
+            </div>
+
+            <button type="submit" id="rsvp-submit-btn" class="confirm-rsvp-btn">Confirm RSVP</button>
+            <p id="rsvp-status" class="rsvp-status" aria-live="polite"></p>
+          </form>
+
+          <p class="powered-by">Powered by ARC's Collection</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>Elijah Millan (Eli) • Dec 27, 2026 • Santuario De Santa Barbara Holy Family Parish &amp; McDonald’s</p>
+      <a href="#main-content">Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Background Audio -->
+  <audio id="bg-audio" loop preload="auto">
+    <source src="assets/audio/isnt-she-lovely-acoustic-mount-hayes.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
